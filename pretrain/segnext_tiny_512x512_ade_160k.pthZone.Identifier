@@ -1,0 +1,4 @@
+[ZoneTransfer]
+ZoneId=3
+ReferrerUrl=https://github.com/Visual-Attention-Network/SegNeXt?tab=readme-ov-file
+HostUrl=https://cloud.tsinghua.edu.cn/seafhttp/files/a4131874-28b4-457f-aaca-fc1806cc4bac/segnext_tiny_512x512_ade_160k.pth
